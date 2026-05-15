@@ -1,0 +1,12 @@
+--- Student Grade Report ---
+Name       Score      Grade
+------------------------------
+Arif       92.0       A    
+Sumi       85.0       B    
+Rony       76.0       C    
+Mita       62.0       D    
+Jasim      45.0       F    
+------------------------------
+Average: 72.00
+Highest: 92.0
+Lowest: 45.0
